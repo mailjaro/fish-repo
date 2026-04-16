@@ -1,0 +1,70 @@
+    html {
+        background-color: #111323;
+        color: #d7caeb;
+        font-family: Vazirmatn;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        margin-top: 1.4em;
+        font-family: 'URW Bookman';
+    }
+
+    a {
+        color: #d9f3fa;
+    }
+
+    a:visited {
+        color: #5d96ec;
+    }
+
+    @media screen {
+        div.sourceCode {
+            margin: 1em 0;
+            /* border-color: cadetblue; */
+            border-color: #767676;
+            border-style: ridge;
+        }
+
+        .sourceCode.bash {
+            padding: 8px 4px 8px 8px;
+            background: #000000;
+            line-height: 1.5em;
+            font-family: 'FiraCode Nerd Font Mono';
+        }
+
+        .sourceCode.default {
+            padding: 8px 4px 8px 8px;
+            line-height: 1.5em;
+            background: #29282a;
+            color: #bdbfc0;
+            font-family: 'FiraCode Nerd Font Mono';
+        }
+
+        /* code.span: */
+        /* co er kommentar */
+        /* cf er if bl.a */
+        /* bu ser ut til å være første ord på linje */
+
+        /* BaseN */
+        code span.bu {
+            color: #b8e7fe;
+        }
+
+        /* Constant */
+        code span.co {
+            color: #5a7652;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        /* BuiltIn */
+        code span.cf {
+            /* color: #43a8ed; */
+            color: #ffbc81;
+            font-weight: bold;
+        }

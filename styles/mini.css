@@ -1,0 +1,92 @@
+/* /* ------------------------------------------------------------
+   Code blocks (Pandoc / sourceCode)
+------------------------------------------------------------ */
+
+.sourceCode,
+pre code {
+    background-color: #2a211c;
+    color: #bdae9d;
+
+    padding: 1em;
+    border-radius: 6px;
+
+    overflow-x: auto;
+
+    line-height: 1.4;
+    font-size: 0.95em;
+}
+
+
+/* ------------------------------------------------------------
+   Syntax highlighting (Skylighting tokens)
+------------------------------------------------------------ */
+
+/* Keywords (Function ;  )  |  in) */
+code span.kw {
+    color: #43a8ed;
+}
+
+/* Control flow (if else for while return) */
+code span.cf {
+    color: #ffbc81;
+}
+
+/* Functions Func-name ls seq */
+code span.fu {
+    color: #99bdfa
+}
+
+/* DecVal */
+code span.dv {
+    color: #f8fd9c;
+}
+
+/* Strings (grouped string-like tokens) */
+code span.st,
+code span.ch,
+code span.sc,
+code span.ss,
+code span.vs {
+    color: #79b37b;
+}
+
+/* Comments */
+code span.co {
+    color: #425b40;
+    font-style: italic;
+}
+
+/* 
+CSS-selektorene benyttes i HTML som span class=<**>
+-----------------------------------------------------------
+  #   CSS-SELEKTOR : Beskrivelse    : HTML-bruk
+-----------------------------------------------------------
+ 0    code span.al : Alert          :
+ 0    code span.an : Annotation     :
+ 23   code span.at : Attribute      : Opsjoner -e osv.
+ 0    code span.bn : BaseN          :
+ 91   code span.bu : BuiltIn        : set echo test
+ 28   code span.cf : ControlFlow    : if else for while return
+ 0    code span.ch : Char           :
+ 0    code span.cn : Constant       :
+ 5    code span.co : Comment        : Kommentarer
+ 0    code span.do : Documentation  :
+ 1    code span.dt : DataType       : \*   
+ 1    code span.dv : DecVal         : Heltall
+ 8    code span.er : Error          : (
+ 66   code span.ex : Extension      : end [ func-kall/-arg math count contains string switch
+ 0    code span.fl : Float          :
+ 6    code span.fu : Function       : Func-name ls seq
+ 0    code span.im : Import         :
+ 0    code span.in : Information    :
+ 23   code span.kw : Keyword        : Function ;  )  |  in 
+ 5    code span.op : Operator       : < >
+ 18   code span.pp : Preprocessor   : [ ] *
+ 0    code span.sc : SpecialChar    :
+ 15   code span.ss : SpecialString  : n og m i [n] [n..m]
+ 50   code span.st : String         : "Streng"
+ 56   code span.va : Variable       : $VAR
+ 0    code span.vs : VerbatimString :
+ 0    code span.wa : Warning        :
+
+*/
