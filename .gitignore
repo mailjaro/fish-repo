@@ -1,1 +1,7 @@
 builds/
+styles/
+configs/
+images/
+runner.sh
+fish.md
+fish-keybindings.md
