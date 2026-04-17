@@ -769,3 +769,9 @@ switch $FIL
         echo "Annet"
 end
 ```
+
+## 📚 Andre hefter i serien
+
+For andre hefter i serien:
+
+📘 [Min startside på GitHub](https://mailjaro.github.io/)
